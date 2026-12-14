@@ -1,0 +1,36 @@
+cd /mnt/user-data/outputs && cp resume_upload.html index.html && cat > README.md << 'EOF'
+# Resume Analyzer - Module 1: Resume Upload
+
+A simple, mobile-friendly web page where a user uploads PDF resumes and the system reads the text of each file.
+
+## Features
+- Upload one or many PDF resumes (tap to choose, or drag and drop)
+- Shows the list of uploaded files with size, pages and word count
+- Extracts and shows the text of each resume (View text / Hide text)
+- Remove one file or clear all
+- Works on phone and laptop, supports dark mode
+- Files are read in the browser only, nothing is sent to a server
+
+## How to run
+1. Download `index.html`
+2. Open it in any browser (needs internet once, to load the PDF.js library)
+
+## Tech used
+- HTML, CSS, JavaScript
+- [PDF.js](https://mozilla.github.io/pdf.js/) for reading PDF text
+
+## Next modules (planned)
+- Module 2: Skill extraction from resume text
+- Module 3: Match resumes with a job description and rank them
+EOF
+ls -la index.html README.md
+
+
+
+
+
+
+
+{"returncode":0,"stdout":"-rw-r--r-- 1 claude 1000  875 Dec 14 07:22 README.md\n-rw-r--r-- 1 claude 1000 9295 Dec 14 07:22 index.html\n","stderr":""}
+
+
